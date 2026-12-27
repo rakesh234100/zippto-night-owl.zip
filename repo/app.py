@@ -1,4 +1,5 @@
 import pandas as pd, streamlit as st
+import os; os.chdir(os.path.dirname(os.path.abspath(__file__)))
 st.set_page_config(page_title="Zippto Night Owl", layout="wide")
 
 @st.cache_data
