@@ -1,0 +1,11 @@
+Q1 316981
+Q2 {'bengaluru': 32123771.74, 'mumbai': 29164027.49, 'gurugram': 17017372.66, 'hyderabad': 16815852.52}
+Q3 16.89
+Q4 {False: 575.3, True: 475.08}
+Q5 {False: 66.584, True: 80.312}
+Q6 night -21.522 day 97.174
+Q7 {'hyderabad': -52.143, 'gurugram': -50.655, 'mumbai': -9.408, 'bengaluru': -1.769}
+Q8 85.716
+Q9 {False: 1.81, True: 2.719}
+Q10 3702 Q11 102224
+Q12 {'free_delivery': 0.746706, 'control': 0.650129} 14.855
